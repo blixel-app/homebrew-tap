@@ -1,6 +1,6 @@
 cask "blixel" do
-  version "0.21.2"
-  sha256 "9157c2f925f1aeb8342f23dfe6dbace9a046c40b5fbf6d6583d6355a5e1ae9c4"
+  version "0.21.3"
+  sha256 "993ff87321d8491ddd3922a2ea44eae69d7d090fa33cc1a7a443e81241ad8b14"
 
   url "https://github.com/blixel-app/blixel-releases/releases/download/v#{version}/Blixel-#{version}.dmg"
   name "Blixel"
